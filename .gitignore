@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+dist/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# TypeScript declaration maps and source maps (not needed in repo)
+*.js.map
+*.d.ts.map
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/

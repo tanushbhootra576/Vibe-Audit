@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    /* ── Language & Environment ──────────────────────── */
+    "target":            "ES2022",
+    "module":            "NodeNext",
+    "moduleResolution":  "NodeNext",
+    "lib":               ["ES2022"],
+
+    /* ── Output ──────────────────────────────────────── */
+    "outDir":            "./dist",
+    "declaration":       true,
+    "declarationMap":    true,
+    "sourceMap":         true,
+
+    /* ── Interop ─────────────────────────────────────── */
+    "esModuleInterop":            true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule":          true,
+
+    /* ── Type Safety ─────────────────────────────────── */
+    "strict":                     true,
+    "noImplicitAny":              true,
+    "strictNullChecks":           true,
+    "noUnusedLocals":             true,
+    "noUnusedParameters":         true,
+    "noFallthroughCasesInSwitch": true,
+
+    /* ── JSX (for test/TargetComponent.tsx) ─────────── */
+    "jsx":               "react-jsx",
+
+    /* ── Misc ────────────────────────────────────────── */
+    "skipLibCheck":                   true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "mcp/**/*.ts",
+    "agent/**/*.ts",
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "test"
+  ]
+}
