@@ -4,24 +4,25 @@
   "description": "Autonomous DOM lifecycle auditor -- multi-agent MCP system built on the Kaggle 5-Day Gen AI Intensive.",
   "type": "module",
   "scripts": {
-    "build":       "tsc",
-    "start":       "node dist/mcp/index.js",
-    "dev":         "tsc --watch",
-    "audit":       "npx tsx agent/orchestrator.ts test/TargetComponent.tsx",
+    "build": "tsc",
+    "start": "node dist/mcp/index.js",
+    "dev": "tsc --watch",
+    "audit": "npx tsx agent/orchestrator.ts test/TargetComponent.tsx",
     "audit:clean": "npx tsx agent/orchestrator.ts test/TargetComponent.tsx 2>/dev/null",
-    "mcp:start":   "node dist/mcp/index.js",
-    "clean":       "node --input-type=module -e \"import{rmSync,existsSync}from'fs';if(existsSync('dist'))rmSync('dist',{recursive:true});\""
+    "mcp:start": "node dist/mcp/index.js",
+    "clean": "node --input-type=module -e \"import{rmSync,existsSync}from'fs';if(existsSync('dist'))rmSync('dist',{recursive:true});\""
   },
   "dependencies": {
-    "@google/generative-ai":         "^0.24.1",
-    "@modelcontextprotocol/sdk":     "^1.12.1",
-    "dotenv":                        "^16.4.5"
+    "@google/generative-ai": "^0.24.1",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
-    "@types/node":  "^22.0.0",
+    "@types/node": "^22.0.0",
     "@types/react": "^18.3.0",
-    "tsx":          "^4.16.0",
-    "typescript":   "^5.5.4"
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.4"
   },
   "engines": {
     "node": ">=18.0.0"
